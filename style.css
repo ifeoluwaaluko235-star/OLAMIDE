@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+}
+.navbar-brand {
+    
+}
+.navbar-nav {
+    display: flex;
+
+}
+.dog {
+    font-size:45px ;
+    margin-top: 5rem;
+    margin-left: 3rem;
+    margin-top: 10rem;
+}
+.cat {
+    font-size:18px ;
+    margin-left: 3rem;
+    
+}
+span {
+    color: blue;
+}
+.head {
+    border-radius: 20px;
+    background-color: rgb(106, 30, 205);
+    color: white;
+    padding: 5px;
+    margin-left: 3rem;
+    width: 10rem;
+}
+.tail {
+    border-radius: 20px;
+    padding: 5px;
+    width: 12rem;
+}
+.im {
+   display: inline-flex;
+   margin-left: 37rem;
+   margin-top: -20rem;
+ 
+    
+}
+
+.container{ display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+   
+    width: 30rem;
+    height: 15rem;
+    border-radius: 20px;
+    text-align: center;
+   margin: 1rem;
+   padding-top: 2rem;
+}
+#box1{
+    background-color:whitesmoke;
+}
+#box2{
+    background-color: whitesmoke;
+}
+#box3{
+    background-color:whitesmoke;
+}
+.app {
+    margin-top: 5rem;
+    font-size: xx-large;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.b {
+    background-color: blueviolet;
+    color: white;
+    height: 2.5rem;
+    border-radius: 5px;
+}
+.pink {
+    float: right;
+    margin-top: -23rem;
+}
+.vet {
+    margin-top: 4rem;
+    
+}
+.cn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bo{
+   
+    width: 30rem;
+    height: 25rem;
+    border-radius: 20px;
+    text-align: center;
+   margin: 1rem;
+   padding-top: 2rem;
+}
+
+#box11 {
+  background-color: whitesmoke;
+}
+
+#box22 {
+    background-color: whitesmoke;
+}
+#box33 {
+    background-color:whitesmoke;
+}
+.p {
+    text-align: center;
+    margin-bottom: 2rem;
+    margin-top: 5rem;
+}
+.v {
+    text-align: center;
+}
+.x {
+width: 15rem;
+border-radius: 15px;
+}
+.y {
+width: 15rem;
+border-radius: 15px;
+background-color: blueviolet;
+color: white;
+}
+.z {
+width: 15rem;
+border-radius: 15px;
+}
